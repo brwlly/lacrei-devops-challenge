@@ -1,0 +1,28 @@
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django
+db.sqlite3
+staticfiles/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Exemplo de variáveis: pode ser versionado
+!.env.example
+
+# Testes e ferramentas
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Sistema operacional e editor
+.DS_Store
+.vscode/
