@@ -26,3 +26,6 @@ htmlcov/
 # Sistema operacional e editor
 .DS_Store
 .vscode/
+# Security scan reports
+trivy-report.json
+lacrei-sbom.json
